@@ -1,0 +1,54 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: "Zen Dots", sans-serif;
+}
+
+:root{
+    --background-color:#3C4844;
+    --container-color:#41C89D;
+    --font-color:#293330;
+    --font-color1:#73684C;
+}
+
+body{
+    background: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.clock-container{
+    background:var(--container-color) ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 700px;
+    gap: 20px;
+    border-radius: 10px;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); 
+     border: none;
+}
+
+.date{
+    font-size: 30px;
+    color:var(--font-color1);
+}
+
+.time{
+    font-size: 50px;
+    color: var(--font-color);
+}
+
+#weekday,#meridian{
+    margin-left: 20px;
+}
+
+#meridian{
+    font-size:30px ;
+}
